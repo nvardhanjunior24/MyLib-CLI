@@ -1,0 +1,42 @@
+[
+    {
+        "username": "admin_pustaka01",
+        "password": "Pustaka#2026_A1"
+    },
+    {
+        "username": "admin_fiksi02",
+        "password": "Fiksi!9482_B2"
+    },
+    {
+        "username": "admin_nonfiksi03",
+        "password": "Nonfiksi@7310_C3"
+    },
+    {
+        "username": "admin_akademik04",
+        "password": "Akademik$5194_D4"
+    },
+    {
+        "username": "admin_katalog05",
+        "password": "Katalog*8263_E5"
+    },
+    {
+        "username": "admin_sirkulasi06",
+        "password": "Sirkulasi#4057_F6"
+    },
+    {
+        "username": "admin_arsip07",
+        "password": "Arsip!6921_G7"
+    },
+    {
+        "username": "admin_verifikasi08",
+        "password": "Verifikasi@3185_H8"
+    },
+    {
+        "username": "admin_laporan09",
+        "password": "Laporan$9542_I9"
+    },
+    {
+        "username": "admin_sistem10",
+        "password": "Sistem*2768_J10"
+    }
+]

@@ -1,0 +1,218 @@
+{
+    "Fiksi": [
+        {
+            "judul": "Bayangan di Ujung Menara Kaca",
+            "nomor_seri": "4821",
+            "jenis_buku": "Novel",
+            "penerbit": "Pustaka Senja",
+            "tahun_terbit": 2021
+        },
+        {
+            "judul": "Kapten Arloji dan Samudra Waktu",
+            "nomor_seri": "7394",
+            "jenis_buku": "Petualangan",
+            "penerbit": "Cahaya Samudra",
+            "tahun_terbit": 2023
+        },
+        {
+            "judul": "Surat dari Kota Tanpa Bayang",
+            "nomor_seri": "1958",
+            "jenis_buku": "Misteri",
+            "penerbit": "Lentera Aksara",
+            "tahun_terbit": 2020
+        },
+        {
+            "judul": "Negeri di Balik Kabut Perak",
+            "nomor_seri": "8642",
+            "jenis_buku": "Fantasi",
+            "penerbit": "Nusantara Fantasi",
+            "tahun_terbit": 2024
+        },
+        {
+            "judul": "Detak Mesin di Lembah Besi",
+            "nomor_seri": "3107",
+            "jenis_buku": "Fiksi Ilmiah",
+            "penerbit": "Orbit Media",
+            "tahun_terbit": 2022
+        },
+        {
+            "judul": "Kucing Hitam di Lorong Hujan",
+            "nomor_seri": "6519",
+            "jenis_buku": "Cerpen",
+            "penerbit": "Pustaka Senja",
+            "tahun_terbit": 2019
+        },
+        {
+            "judul": "Peta Rahasia Sang Kartografer",
+            "nomor_seri": "9204",
+            "jenis_buku": "Novel",
+            "penerbit": "Cahaya Samudra",
+            "tahun_terbit": 2025
+        },
+        {
+            "judul": "Lampu Tua di Stasiun Tua",
+            "nomor_seri": "5483",
+            "jenis_buku": "Drama",
+            "penerbit": "Lentera Aksara",
+            "tahun_terbit": 2018
+        },
+        {
+            "judul": "Penjaga Gerbang Cermin",
+            "nomor_seri": "2760",
+            "jenis_buku": "Fantasi",
+            "penerbit": "Nusantara Fantasi",
+            "tahun_terbit": 2023
+        },
+        {
+            "judul": "Gema Langkah di Kubah Malam",
+            "nomor_seri": "8015",
+            "jenis_buku": "Misteri",
+            "penerbit": "Orbit Media",
+            "tahun_terbit": 2024
+        }
+    ],
+    "Nonfiksi": [
+        {
+            "judul": "Jejak Kaki di Puncak Argopuro",
+            "nomor_seri": "6128",
+            "jenis_buku": "Kisah Perjalanan Nonfiksi",
+            "penerbit": "Jejak Rimba",
+            "tahun_terbit": 2022
+        },
+        {
+            "judul": "Komik Sejarah Pelayaran Nusantara",
+            "nomor_seri": "3849",
+            "jenis_buku": "Komik Nonfiksi",
+            "penerbit": "Grafis Nusantara",
+            "tahun_terbit": 2021
+        },
+        {
+            "judul": "Catatan Harian Sang Pembuat Peta",
+            "nomor_seri": "9471",
+            "jenis_buku": "Biografi",
+            "penerbit": "Pena Kehidupan",
+            "tahun_terbit": 2020
+        },
+        {
+            "judul": "Seni Menata Waktu di Era Digital",
+            "nomor_seri": "1536",
+            "jenis_buku": "Pengembangan Diri",
+            "penerbit": "Cakrawala Mandiri",
+            "tahun_terbit": 2024
+        },
+        {
+            "judul": "Komik Ekologi Hutan Bakau",
+            "nomor_seri": "7720",
+            "jenis_buku": "Komik Nonfiksi",
+            "penerbit": "Grafis Nusantara",
+            "tahun_terbit": 2023
+        },
+        {
+            "judul": "Dari Bengkel Kecil ke Pabrik Otomatis",
+            "nomor_seri": "4902",
+            "jenis_buku": "Memoar",
+            "penerbit": "Pena Kehidupan",
+            "tahun_terbit": 2019
+        },
+        {
+            "judul": "Panduan Praktis Merawat Kebun Kota",
+            "nomor_seri": "8357",
+            "jenis_buku": "Buku Panduan",
+            "penerbit": "Jejak Rimba",
+            "tahun_terbit": 2022
+        },
+        {
+            "judul": "Esai tentang Ruang Publik dan Kota",
+            "nomor_seri": "2691",
+            "jenis_buku": "Kumpulan Esai",
+            "penerbit": "Cakrawala Mandiri",
+            "tahun_terbit": 2021
+        },
+        {
+            "judul": "Komik Astronomi untuk Pemula",
+            "nomor_seri": "5814",
+            "jenis_buku": "Komik Nonfiksi",
+            "penerbit": "Grafis Nusantara",
+            "tahun_terbit": 2025
+        },
+        {
+            "judul": "Rahasia Dapur Tradisional Pesisir",
+            "nomor_seri": "7063",
+            "jenis_buku": "Buku Panduan",
+            "penerbit": "Pena Kehidupan",
+            "tahun_terbit": 2018
+        }
+    ],
+    "Referensi / Akademik": [
+        {
+            "judul": "Pengantar Struktur Data dan Algoritma",
+            "nomor_seri": "3418",
+            "jenis_buku": "Buku Ajar",
+            "penerbit": "Pustaka Ilmiah",
+            "tahun_terbit": 2023
+        },
+        {
+            "judul": "Dasar-Dasar Logika Matematika Terapan",
+            "nomor_seri": "6952",
+            "jenis_buku": "Diktat Kuliah",
+            "penerbit": "Akademika Press",
+            "tahun_terbit": 2022
+        },
+        {
+            "judul": "Kamus Istilah Sistem Informasi Modern",
+            "nomor_seri": "8174",
+            "jenis_buku": "Kamus Referensi",
+            "penerbit": "Pustaka Ilmiah",
+            "tahun_terbit": 2024
+        },
+        {
+            "judul": "Metodologi Penelitian Kuantitatif dan Kualitatif",
+            "nomor_seri": "2086",
+            "jenis_buku": "Buku Teks",
+            "penerbit": "Sains Utama",
+            "tahun_terbit": 2021
+        },
+        {
+            "judul": "Arsitektur Komputer dan Organisasi Sistem",
+            "nomor_seri": "5390",
+            "jenis_buku": "Buku Ajar",
+            "penerbit": "Akademika Press",
+            "tahun_terbit": 2024
+        },
+        {
+            "judul": "Ensiklopedia Energi Terbarukan",
+            "nomor_seri": "9625",
+            "jenis_buku": "Ensiklopedia",
+            "penerbit": "Sains Utama",
+            "tahun_terbit": 2023
+        },
+        {
+            "judul": "Statistika Dasar untuk Analisis Data",
+            "nomor_seri": "4279",
+            "jenis_buku": "Buku Teks",
+            "penerbit": "Pustaka Ilmiah",
+            "tahun_terbit": 2020
+        },
+        {
+            "judul": "Prinsip Rekayasa Perangkat Lunak Terstruktur",
+            "nomor_seri": "1743",
+            "jenis_buku": "Buku Ajar",
+            "penerbit": "Akademika Press",
+            "tahun_terbit": 2025
+        },
+        {
+            "judul": "Atlas Geologi dan Geomorfologi Regional",
+            "nomor_seri": "6480",
+            "jenis_buku": "Atlas Referensi",
+            "penerbit": "Sains Utama",
+            "tahun_terbit": 2019
+        },
+        {
+            "judul": "Etika Profesi dan Tata Kelola Teknologi",
+            "nomor_seri": "8831",
+            "jenis_buku": "Monograf Akademik",
+            "penerbit": "Pustaka Ilmiah",
+            "tahun_terbit": 2024
+        }
+    ]
+}
